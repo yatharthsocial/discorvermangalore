@@ -13,10 +13,12 @@ import logo from "@/assets/dm-logo.png";
 import { EducationDirectory } from "@/components/EducationDirectory";
 import { JsonLd } from "@/components/JsonLd";
 import { faqs, forFilter, institutions } from "@/lib/education";
-import { absoluteUrl } from "@/lib/site";
+import { absoluteUrl, site } from "@/lib/site";
 
 const description =
-  "Schools, medical, engineering, MBA, hotel management and mass media colleges in and around Mangaluru, led by Alva's Education Foundation in Moodbidri.";
+  "Schools and colleges in and around Mangaluru, led by Alva's Education Foundation, Moodbidri: Alva's English and Kannada medium schools, Alva's Central School (CBSE), hostels, sports and medical, engineering and MBA colleges.";
+
+const guideHref = "/blog/alvas-education-foundation-moodbidri-schools-guide";
 
 const alvas = institutions.find((i) => i.id === "alvas-education-foundation");
 
@@ -36,6 +38,17 @@ export const metadata: Metadata = {
     "mass media colleges in Mangalore",
     "Alva's Education Foundation",
     "Alva's Moodbidri",
+    "Alva's school",
+    "Alva's Central School",
+    "Alva's English Medium High School",
+    "Alva's Kannada Medium School",
+    "Alva's hostel",
+    "Alva's admission 2027",
+    "best schools in Karnataka",
+    "best residential schools in Karnataka",
+    "best schools near Mangalore",
+    "schools in Moodbidri",
+    "CBSE schools in Dakshina Kannada",
   ],
   alternates: { canonical: "/education" },
   openGraph: {
@@ -84,6 +97,8 @@ export default function EducationPage() {
     name: "Education in Mangaluru",
     description,
     url,
+    dateModified: new Date(site.updated).toISOString(),
+    inLanguage: "en-IN",
     mainEntity: { "@id": `${url}#institutions` },
     about: institutions
       .filter((i) => i.featured)
@@ -170,6 +185,26 @@ export default function EducationPage() {
           India&apos;s best-known education hubs. Browse schools and colleges
           for medicine, engineering, MBA, hotel management and mass media, all
           in one place.
+        </p>
+
+        <p className="mt-4 max-w-3xl leading-relaxed">
+          Leading the list is{" "}
+          <strong className="text-brand-navy">
+            Alva&apos;s Education Foundation
+          </strong>{" "}
+          in Moodbidri, which runs English and Kannada medium schools, Alva&apos;s
+          Central School (CBSE), hostels and colleges on one campus.{" "}
+          <Link
+            href={guideHref}
+            className="font-semibold text-brand-orange underline underline-offset-4 hover:text-brand-teal"
+          >
+            Read our parent&apos;s guide to Alva&apos;s schools
+          </Link>
+          .
+        </p>
+        <p className="mt-3 text-sm text-brand-navy/60">
+          Last reviewed{" "}
+          <time dateTime={site.updated}>17 December 2026</time>
         </p>
       </section>
 

@@ -86,12 +86,14 @@ const list: Institution[] = [
     featured: true,
     alvas: true,
     summary:
-      "Founded by Dr. M. Mohan Alva, Alva's Education Foundation runs a large campus in Moodbidri, about 35 km from Mangaluru, with institutions from school level right up to professional colleges. It is known across Karnataka for combining academics with sport, arts and culture.",
+      "Founded by Dr. M. Mohan Alva, Alva's Education Foundation runs the Vidyagiri campus in Moodbidri, about 35 km from Mangaluru. Its schools run from kindergarten to high school, in English and Kannada medium, along with Alva's Central School (CBSE). Pre-university, degree and professional colleges are on the same campus. Alva's is known across Karnataka for combining academics with residential hostels, sport, arts and culture.",
     highlights: [
-      "School, pre-university, degree and professional colleges on one campus",
-      "Engineering and health sciences, including ayurveda",
-      "Strong focus on sports and cultural training alongside academics",
-      "Home of Alva's Virasat and Alva's Nudisiri cultural festivals",
+      "Kindergarten, English and Kannada medium schools and Alva's Central School (CBSE)",
+      "Hostels, so students can live and study on campus",
+      "Ekalavya sports programme, plus Yakshagana, music and dance training",
+      "Free education under the Adoption Scheme for talented students",
+      "Pre-university, engineering, health sciences and ayurveda colleges on one campus",
+      "Home of Alva's Nudisiri Virasat, 6 to 10 January 2027",
     ],
     website: "https://alvas.org",
     image: alvasCollegeImg,
@@ -312,5 +314,30 @@ export const faqs: { question: string; answer: string }[] = [
     question: "What can you study at Alva's Education Foundation?",
     answer:
       "Alva's runs institutions from school and pre-university level to degree and professional colleges, including engineering and ayurveda. Check the official website for current courses and admissions.",
+  },
+  {
+    question: "Which schools does Alva's run in Moodbidri?",
+    answer:
+      "Alva's Education Foundation runs a kindergarten, an English medium higher primary school, Alva's English Medium High School, Alva's Kannada Medium School, Alva's Central School (CBSE) and Alva's Special School, all on its Vidyagiri campus in Moodbidri near Mangaluru.",
+  },
+  {
+    question: "Is Alva's a residential school?",
+    answer:
+      "Yes. Alva's is known for its hostel system, which lets students stay on campus with a structured routine of study, sports and cultural training. Confirm hostel availability for your child's class with the school.",
+  },
+  {
+    question: "Why is Alva's one of the best-known schools in Karnataka?",
+    answer:
+      "Families across Karnataka choose Alva's for its combination of academics with sports coaching through the Ekalavya programme, training in Yakshagana, music and dance, residential hostels, and free education for talented students under the Adoption Scheme. Students can study from kindergarten to professional college on one campus.",
+  },
+  {
+    question: "Does Alva's offer free education?",
+    answer:
+      "Yes. Under its Free Education and Adoption Scheme, Alva's gives free education to selected students who excel in academics, sports or culture, to differently abled students and to children from tribal communities. Selected sports students also receive free food and accommodation.",
+  },
+  {
+    question: "How do I get admission to Alva's school?",
+    answer:
+      "Contact the schools directly through alvas.org, alvasschools.com or alvascentralschool.com, or call the Alva's Education Foundation office in Moodbidri on 08258-238104.",
   },
 ];

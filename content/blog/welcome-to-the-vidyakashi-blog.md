@@ -4,6 +4,7 @@ description: "What you'll find on the Vidyakashi blog and how each article is st
 date: 2026-09-28
 author: "Vidyakashi Team"
 tags: ["announcement", "vidyakashi"]
+draft: true
 summary: "The Vidyakashi blog publishes practical, question-led guides. Every article opens with a short direct answer, then goes deeper, and ends with an FAQ."
 faqs:
   - question: "How often is the Vidyakashi blog updated?"
