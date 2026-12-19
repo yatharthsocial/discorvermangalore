@@ -37,7 +37,7 @@ const cards: {
     imageAlt:
       "Alva's Pre-University College building with a Yakshagana figure statue at the entrance",
     imagePosition: "50% 30%",
-    text: "Colleges, universities and courses in Mangaluru, from NITK Surathkal and Mangalore University to leading medical and engineering colleges.",
+    text: "Schools and colleges in and around Mangaluru, led by Alva's Education Foundation in Moodbidri: CBSE and state-board schools with hostels, plus medical and engineering colleges.",
   },
   {
     icon: Waves,

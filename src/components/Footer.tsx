@@ -1,14 +1,25 @@
 import Image from "next/image";
 import Link from "next/link";
 import logo from "@/assets/dm-logo.png";
+import { alvas } from "@/lib/alvas";
 import { site } from "@/lib/site";
 
 const topics = [
-  "Education & Universities",
-  "Beaches",
-  "Temples & Heritage",
-  "Arts & Culture",
-  "Cuisine",
+  { label: "Education & Universities", href: "/education" },
+  { label: "Beaches", href: "/beaches" },
+  { label: "Temples & Heritage", href: "/temples" },
+  { label: "Arts & Culture", href: "/culture" },
+  { label: "Cuisine", href: "/cuisine" },
+  { label: "Blog", href: "/blog" },
+];
+
+// Shown on every page. Normal (followed) links to Alva's official websites.
+const alvasLinks = [
+  { label: "Alva's Schools, Moodbidri (official site)", href: alvas.websites.schools },
+  { label: "Alva's School: hostel & admissions", href: "/alvas-school" },
+  { label: "Alva's results 2026", href: "/blog/alvas-school-results-2026-sslc-cbse-puc-neet" },
+  { label: "Alva's Education Foundation", href: alvas.websites.foundation },
+  { label: "Alva's Central School (CBSE)", href: alvas.websites.centralSchool },
 ];
 
 export function Footer() {
@@ -16,7 +27,7 @@ export function Footer() {
     <footer className="relative overflow-hidden bg-brand-sand text-brand-navy">
       <div className="mx-auto grid max-w-6xl gap-12 px-4 pb-10 pt-16 sm:px-8 sm:pt-20 lg:grid-cols-12 lg:px-12">
         {/* Brand */}
-        <div className="lg:col-span-5">
+        <div className="lg:col-span-4">
           <Link
             href="/"
             aria-label="Discover Mangaluru home"
@@ -34,18 +45,42 @@ export function Footer() {
           </p>
         </div>
 
+        {/* Alva's */}
+        <div className="lg:col-span-3 lg:col-start-6">
+          <p className="font-display text-sm font-semibold uppercase tracking-[0.25em] text-brand-teal">
+            Alva&apos;s School, Moodbidri
+          </p>
+          <ul className="mt-5 space-y-2 text-sm">
+            {alvasLinks.map((l) => (
+              <li key={l.href}>
+                {l.href.startsWith("/") ? (
+                  <Link href={l.href} className="text-brand-navy/80 hover:text-brand-orange">
+                    {l.label}
+                  </Link>
+                ) : (
+                  <a href={l.href} className="text-brand-navy/80 hover:text-brand-orange">
+                    {l.label}
+                  </a>
+                )}
+              </li>
+            ))}
+          </ul>
+        </div>
+
         {/* Topics */}
-        <div className="lg:col-span-5 lg:col-start-8">
+        <div className="lg:col-span-4 lg:col-start-9">
           <p className="font-display text-sm font-semibold uppercase tracking-[0.25em] text-brand-teal">
             What we cover
           </p>
           <ul className="mt-5 flex flex-wrap gap-2">
             {topics.map((t) => (
-              <li
-                key={t}
-                className="rounded-full border border-brand-navy/15 bg-white/60 px-3.5 py-1.5 text-sm text-brand-navy/80"
-              >
-                {t}
+              <li key={t.href}>
+                <Link
+                  href={t.href}
+                  className="block rounded-full border border-brand-navy/15 bg-white/60 px-3.5 py-1.5 text-sm text-brand-navy/80 transition-colors hover:border-brand-orange hover:text-brand-orange"
+                >
+                  {t.label}
+                </Link>
               </li>
             ))}
           </ul>

@@ -2,7 +2,7 @@
 title: "Alva's Education Foundation, Moodbidri: A Parent's Guide to Alva's Schools (2027)"
 description: "Everything parents need to know about Alva's schools in Moodbidri near Mangaluru: English and Kannada medium schools, Alva's Central School (CBSE), hostel life, sports, culture and the free education Adoption Scheme."
 date: 2026-12-17
-updated: 2026-12-17
+updated: 2026-12-19
 author: "Vidyakashi Team"
 image: "/alvas-campus-moodbidri.jpg"
 tags:
@@ -28,14 +28,14 @@ faqs:
   - question: "Why do parents across Karnataka choose Alva's?"
     answer: "Parents choose Alva's for its combination of academics with serious sports coaching through the Ekalavya sports programme, cultural training in Yakshagana, music and dance, a residential campus, and a single campus that runs from kindergarten to professional colleges."
   - question: "How do I apply for admission to Alva's schools?"
-    answer: "Admissions are handled directly by the schools. Visit alvas.org, alvasschools.com or alvascentralschool.com, or call the Alva's Education Foundation office in Moodbidri on 08258-238104."
+    answer: "Admissions are handled directly by the schools. Visit alvasschools.com, alvascentralschool.com or alvas.org, or call the Alva's Education Foundation office in Moodbidri on 08258-238104."
   - question: "When is Alva's Nudisiri Virasat 2027?"
     answer: "Alva's Nudisiri Virasat 2027 takes place from 6 to 10 January 2027 at the Vidyagiri campus in Moodbidri. It combines Alva's Nudisiri, a festival of Kannada literature, with Alva's Virasat, a festival of music, dance and the arts."
 ---
 
 Looking for a school near **Mangaluru** that takes academics, sport and the arts equally seriously? Many families in Karnataka start their search with **Alva's Education Foundation** in **Moodbidri**. This guide covers which schools Alva's runs, what campus life is like, and how to apply.
 
-*Last reviewed on 17 December 2026. Always confirm fees, classes and admission dates with the school before applying.*
+*Last reviewed on 19 December 2026. Always confirm fees, classes and admission dates with the school before applying. For hostels, 2026 results and admissions in one place, see our [Alva's School hub](/alvas-school).*
 
 ## What is Alva's Education Foundation?
 
@@ -65,11 +65,20 @@ Moodbidri is a quiet heritage town known for its Jain basadis, including the [th
 
 After school, students can continue to **Alva's Pre-University College** and Alva's degree, engineering, health sciences, management and physical education colleges, all on the same campus. See the full [education directory for Mangaluru](/education).
 
+## How did Alva's do in 2026?
+
+- **SSLC:** 100% at Alva's High School, with 75 students above 600/625 ([Vartha Bharati](https://www.varthabharati.in/dakshinakannada/-100--2126748))
+- **CBSE Class 10:** 100% for the sixth year in a row, with 46 students above 95% ([Pingara](https://pingara.com/kannada-news/alvas-cbse-result-2026/))
+- **II PUC Commerce:** Disha of Alva's College scored 600/600 to take first rank in Karnataka ([Daijiworld](https://www.daijiworld.com/news/newsDisplay?newsID=1311438))
+- **Sport:** Alva's School won the State U-17 athletics title with 26 medals ([Pingara](https://pingara.com/kannada-news/26-medals-for-alvas-school-12-athletes-qualify-for-national-level/))
+
+Read the full [Alva's results 2026](/blog/alvas-school-results-2026-sslc-cbse-puc-neet).
+
 ## What makes Alva's schools different?
 
 ### Academics with a residential routine
 
-Dr. Mohan Alva built the campus around a **hostel system**, so students can stay on campus around the clock. Study hours, coaching and activities follow a structured daily routine. Families from across Karnataka, many from outside Dakshina Kannada, choose Alva's for this reason.
+Dr. Mohan Alva built the campus around a **hostel system**, so students can stay on campus around the clock. There are **separate hostels for boys and girls with full-time wardens**, food and transport ([Alva's Central School](https://alvascentralschool.com/facilities/)). See our [guide to Alva's hostels](/blog/best-school-with-hostel-in-karnataka-alvas-moodbidri). Study hours, coaching and activities follow a structured daily routine. Families from across Karnataka, many from outside Dakshina Kannada, choose Alva's for this reason.
 
 ### Sports: the Ekalavya programme
 
@@ -98,7 +107,7 @@ If you are thinking about Alva's for your child, the festival is a good time to 
 ## How to apply to Alva's schools
 
 1. **Choose the school and board:** English medium (state syllabus), Kannada medium, or Alva's Central School (CBSE).
-2. **Check current admissions** on the official websites: [alvas.org](https://alvas.org), [alvasschools.com](https://alvasschools.com) and [alvascentralschool.com](https://alvascentralschool.com).
+2. **Check current admissions** on the official website, [Alva's Schools, Moodbidri](https://alvasschools.com). For CBSE, see [alvascentralschool.com](https://alvascentralschool.com); for the foundation, [alvas.org](https://alvas.org).
 3. **Ask about hostel places** if your child will live on campus.
 4. **Ask about the Adoption Scheme** if your child has a strong record in academics, sports or the arts.
 5. **Visit the campus** in Moodbidri. It is an easy day trip from Mangaluru.

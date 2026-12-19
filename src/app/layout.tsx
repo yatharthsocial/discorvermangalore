@@ -75,6 +75,13 @@ const organization: Organization = {
   url: site.url,
   logo: absoluteUrl(site.logo),
   sameAs: site.sameAs,
+  knowsAbout: [
+    "Mangaluru",
+    "Alva's Education Foundation",
+    "Alva's School, Moodbidri",
+    "Residential schools in Karnataka",
+    "Education in Dakshina Kannada",
+  ],
 };
 
 const website: WebSite = {

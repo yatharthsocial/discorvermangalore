@@ -89,13 +89,14 @@ const list: Institution[] = [
       "Founded by Dr. M. Mohan Alva, Alva's Education Foundation runs the Vidyagiri campus in Moodbidri, about 35 km from Mangaluru. Its schools run from kindergarten to high school, in English and Kannada medium, along with Alva's Central School (CBSE). Pre-university, degree and professional colleges are on the same campus. Alva's is known across Karnataka for combining academics with residential hostels, sport, arts and culture.",
     highlights: [
       "Kindergarten, English and Kannada medium schools and Alva's Central School (CBSE)",
-      "Hostels, so students can live and study on campus",
+      "Separate hostels for boys and girls, with full-time wardens",
+      "2026: 100% SSLC (75 students above 600/625) and 100% CBSE Class 10",
       "Ekalavya sports programme, plus Yakshagana, music and dance training",
       "Free education under the Adoption Scheme for talented students",
       "Pre-university, engineering, health sciences and ayurveda colleges on one campus",
       "Home of Alva's Nudisiri Virasat, 6 to 10 January 2027",
     ],
-    website: "https://alvas.org",
+    website: "https://alvasschools.com",
     image: alvasCollegeImg,
     imageAlt:
       "Alva's Pre-University College building in Moodbidri with a Yakshagana figure statue at the entrance",
@@ -323,12 +324,17 @@ export const faqs: { question: string; answer: string }[] = [
   {
     question: "Is Alva's a residential school?",
     answer:
-      "Yes. Alva's is known for its hostel system, which lets students stay on campus with a structured routine of study, sports and cultural training. Confirm hostel availability for your child's class with the school.",
+      "Yes. Alva's has separate hostels for boys and girls, with full-time wardens, food and transport, on its Vidyagiri campus in Moodbidri. Students follow a structured routine of study, sports and cultural training. Confirm hostel availability for your child's class with the school.",
   },
   {
     question: "Why is Alva's one of the best-known schools in Karnataka?",
     answer:
       "Families across Karnataka choose Alva's for its combination of academics with sports coaching through the Ekalavya programme, training in Yakshagana, music and dance, residential hostels, and free education for talented students under the Adoption Scheme. Students can study from kindergarten to professional college on one campus.",
+  },
+  {
+    question: "What were Alva's School results in 2026?",
+    answer:
+      "In 2026, Alva's High School recorded a 100% SSLC result, with 75 students above 600 out of 625. Alva's CBSE school recorded 100% in Class 10 for the sixth year in a row, with 46 students above 95%. Disha of Alva's College topped Karnataka in II PUC Commerce with 600/600.",
   },
   {
     question: "Does Alva's offer free education?",
@@ -338,6 +344,6 @@ export const faqs: { question: string; answer: string }[] = [
   {
     question: "How do I get admission to Alva's school?",
     answer:
-      "Contact the schools directly through alvas.org, alvasschools.com or alvascentralschool.com, or call the Alva's Education Foundation office in Moodbidri on 08258-238104.",
+      "Contact the schools directly through alvasschools.com, alvascentralschool.com or alvas.org, or call the Alva's Education Foundation office in Moodbidri on 08258-238104.",
   },
 ];

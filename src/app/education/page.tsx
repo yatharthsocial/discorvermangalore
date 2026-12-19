@@ -195,16 +195,23 @@ export default function EducationPage() {
           in Moodbidri, which runs English and Kannada medium schools, Alva&apos;s
           Central School (CBSE), hostels and colleges on one campus.{" "}
           <Link
+            href="/alvas-school"
+            className="font-semibold text-brand-orange underline underline-offset-4 hover:text-brand-teal"
+          >
+            See Alva&apos;s hostels, 2026 results and admissions
+          </Link>{" "}
+          or read our{" "}
+          <Link
             href={guideHref}
             className="font-semibold text-brand-orange underline underline-offset-4 hover:text-brand-teal"
           >
-            Read our parent&apos;s guide to Alva&apos;s schools
+            parent&apos;s guide to Alva&apos;s schools
           </Link>
           .
         </p>
         <p className="mt-3 text-sm text-brand-navy/60">
           Last reviewed{" "}
-          <time dateTime={site.updated}>17 December 2026</time>
+          <time dateTime={site.updated}>19 December 2026</time>
         </p>
       </section>
 

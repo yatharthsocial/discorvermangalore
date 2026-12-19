@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import type { BlogPosting, BreadcrumbList, FAQPage } from "schema-dts";
+import { AlvasCallout } from "@/components/AlvasSpotlight";
 import { JsonLd } from "@/components/JsonLd";
 import { getAllPosts, getPost } from "@/lib/posts";
 import { absoluteUrl, site } from "@/lib/site";
@@ -132,6 +133,8 @@ export default async function PostPage({ params }: PageProps<"/blog/[slug]">) {
           </div>
         </section>
       )}
+
+      <AlvasCallout />
     </article>
   );
 }
