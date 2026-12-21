@@ -52,6 +52,7 @@ export const virasat = {
     "Five days of Kannada literature, talks and conversations",
     "Music, dance and folk performances, including Yakshagana",
     "This year's theme: Kannada Manasu, Bhavishyada Kanasu",
+    "31st Virasat and 17th Nudisiri; Vidyarthisiri on 8 January, Yuvasiri on 9 January",
     "Organised by Alva's Education Foundation in Moodbidri",
   ],
   website: "https://www.aiet.org.in/celebrations/alvas-nudisiri/",

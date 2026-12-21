@@ -2,7 +2,7 @@
 title: "Best School with Hostel in Karnataka? A Parent's Guide to Alva's Hostels in Moodbidri"
 description: "Looking for the best school with hostel in Karnataka? This guide covers Alva's School hostels in Moodbidri, near Mangaluru: separate boys' and girls' hostels, wardens, food, study support, sport, safety, 2026 results and how to apply."
 date: 2026-12-19
-updated: 2026-12-19
+updated: 2026-12-21
 author: "Vidyakashi Team"
 image: "/alvas-schools-moodbidri.jpg"
 tags:
@@ -33,7 +33,7 @@ Searching for the **best school with hostel in Karnataka**? Karnataka has **no o
 
 This guide explains what Alva's hostels offer and how they compare across boards. See all the facts in one place on our [Alva's School hub page](/alvas-school).
 
-*Last reviewed 19 December 2026. Confirm fees, seats and dates with the school before applying.*
+*Last reviewed 21 December 2026. Confirm fees, seats and dates with the school before applying. Ready to apply? Follow our [Alva's School admission 2027–28 guide](/blog/alvas-school-admission-2027-28-how-to-apply).*
 
 ## What do Alva's hostels offer?
 
@@ -72,7 +72,7 @@ Hostel students train on campus. In November 2026, Alva's School won the **overa
 
 ### Culture
 
-Students learn Yakshagana, music, dance and theatre on campus. Every January the campus hosts **Alva's Nudisiri Virasat**, which runs **6–10 January 2027** ([details](/culture)).
+Students learn Yakshagana, music, dance and theatre on campus. Every January the campus hosts **Alva's Nudisiri–Virasat**. The 2027 festival runs **6–10 January**, with Vidyarthisiri, the students' festival, on 8 January ([what to see](/blog/alvas-nudisiri-virasat-2027-moodbidri-guide)).
 
 ### One campus to college
 
@@ -80,7 +80,7 @@ After Class 10, students can move to Alva's PU College on the same campus, witho
 
 ## Is there a free hostel school in Karnataka?
 
-Yes. At **Alva's Kannada Medium School**, more than **750 children in Classes 6 to 10** study with **free tuition, hostel, food and textbooks**. For 2026–27, **23,141 students** from across Karnataka applied. Selection is by an entrance test, a written round and an interview ([Vartha Bharati](https://www.varthabharati.in/dakshinakannada/--2116029)). Applications usually open in December.
+Yes. At **Alva's Kannada Medium School**, more than **750 children in Classes 6 to 10** study with **free tuition, hostel, food and textbooks**. For 2026–27, **23,141 students** from across Karnataka applied. Selection is by an entrance test, a written round and an interview ([Vartha Bharati](https://www.varthabharati.in/dakshinakannada/--2116029)). No recommendation is needed. Apply at [scholarship.alvas.org](https://scholarship.alvas.org), and see [how the Adoption Scheme works](/blog/alvas-school-admission-2027-28-how-to-apply#step-4-applying-for-free-education-use-the-adoption-scheme).
 
 ## Questions to ask on your campus visit
 

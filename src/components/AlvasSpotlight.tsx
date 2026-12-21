@@ -83,6 +83,9 @@ export function AlvasCallout() {
         <Link href="/alvas-school" className="underline underline-offset-4">
           Hostel, results &amp; admissions
         </Link>
+        <Link href="/blog/alvas-school-admission-2027-28-how-to-apply" className="underline underline-offset-4">
+          How to apply for 2027–28
+        </Link>
         <a href={alvas.websites.centralSchool} className="underline underline-offset-4">
           Alva&apos;s Central School (CBSE)
         </a>

@@ -287,6 +287,18 @@ export default function CulturePage() {
               Visit the Alva&apos;s Nudisiri website
               <ArrowUpRight aria-hidden className="size-4" />
             </a>
+            <p className="mt-4 text-sm">
+              <Link
+                href="/blog/alvas-nudisiri-virasat-2027-moodbidri-guide"
+                className="font-semibold text-brand-orange underline underline-offset-4"
+              >
+                Nudisiri–Virasat 2027 guide: dates, theme and what to see
+              </Link>
+              {" · "}
+              <Link href="/alvas-school" className="underline underline-offset-4">
+                Visiting Alva&apos;s School? Hostels and admissions
+              </Link>
+            </p>
           </div>
         </article>
       </section>

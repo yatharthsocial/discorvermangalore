@@ -2,7 +2,7 @@
 title: "Alva's Education Foundation, Moodbidri: A Parent's Guide to Alva's Schools (2027)"
 description: "Everything parents need to know about Alva's schools in Moodbidri near Mangaluru: English and Kannada medium schools, Alva's Central School (CBSE), hostel life, sports, culture and the free education Adoption Scheme."
 date: 2026-12-17
-updated: 2026-12-19
+updated: 2026-12-21
 author: "Vidyakashi Team"
 image: "/alvas-campus-moodbidri.jpg"
 tags:
@@ -30,12 +30,12 @@ faqs:
   - question: "How do I apply for admission to Alva's schools?"
     answer: "Admissions are handled directly by the schools. Visit alvasschools.com, alvascentralschool.com or alvas.org, or call the Alva's Education Foundation office in Moodbidri on 08258-238104."
   - question: "When is Alva's Nudisiri Virasat 2027?"
-    answer: "Alva's Nudisiri Virasat 2027 takes place from 6 to 10 January 2027 at the Vidyagiri campus in Moodbidri. It combines Alva's Nudisiri, a festival of Kannada literature, with Alva's Virasat, a festival of music, dance and the arts."
+    answer: "Alva's Nudisiri Virasat 2027 takes place from 6 to 10 January 2027 in Moodbidri. It is the 31st Virasat and 17th Nudisiri, on the theme 'Kannada Manasu, Bhavishyada Kanasu'. It combines Alva's Nudisiri, a festival of Kannada literature, with Alva's Virasat, a festival of music, dance and the arts."
 ---
 
 Looking for a school near **Mangaluru** that takes academics, sport and the arts equally seriously? Many families in Karnataka start their search with **Alva's Education Foundation** in **Moodbidri**. This guide covers which schools Alva's runs, what campus life is like, and how to apply.
 
-*Last reviewed on 19 December 2026. Always confirm fees, classes and admission dates with the school before applying. For hostels, 2026 results and admissions in one place, see our [Alva's School hub](/alvas-school).*
+*Last reviewed on 21 December 2026. Always confirm fees, classes and admission dates with the school before applying. For hostels, 2026 results and admissions in one place, see our [Alva's School hub](/alvas-school). Applying now? Read the [Alva's admission 2027–28 guide](/blog/alvas-school-admission-2027-28-how-to-apply).*
 
 ## What is Alva's Education Foundation?
 

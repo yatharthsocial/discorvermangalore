@@ -2,7 +2,7 @@
 title: "Alva's School Results 2026: 100% SSLC, 100% CBSE, State Topper in II PUC and NEET 653"
 description: "All of Alva's 2026 results in one place: 100% SSLC with 75 students above 600, 100% CBSE Class 10 for the sixth year, a 600/600 II PUC state topper, a NEET score of 653, State U-17 athletics champions and 150 new MBBS seats."
 date: 2026-12-19
-updated: 2026-12-19
+updated: 2026-12-21
 author: "Vidyakashi Team"
 image: "/alvas-schools-moodbidri.jpg"
 tags:
@@ -31,7 +31,7 @@ faqs:
 
 **Alva's School** and the colleges of **Alva's Education Foundation** in **Moodbidri**, near Mangaluru, had a strong 2026. Here are the year's results and achievements in one place, each linked to the news report it comes from.
 
-*Last reviewed 19 December 2026. For schools, hostels and admissions, see our [Alva's School hub](/alvas-school).*
+*Last reviewed 21 December 2026. For schools, hostels and admissions, see our [Alva's School hub](/alvas-school).*
 
 ## 2026 at a glance
 
@@ -72,7 +72,8 @@ Karnataka does not publish an official ranking of schools. On 2026 results, Alva
 
 - **CBSE:** [alvascentralschool.com](https://alvascentralschool.com)
 - **Alva's Schools (state syllabus and SSLC):** [alvasschools.com](https://alvasschools.com)
-- **Free Kannada medium seats:** [scholarship.alvas.org](https://scholarship.alvas.org) (applications usually open in December)
+- **Free Kannada medium seats:** [scholarship.alvas.org](https://scholarship.alvas.org) (Adoption Scheme, selection by entrance test)
+- **Step by step:** our [Alva's School admission 2027–28 guide](/blog/alvas-school-admission-2027-28-how-to-apply)
 - **Foundation office:** [alvas.org](https://alvas.org), 08258-238104
 
-Visiting Moodbidri in January? The campus hosts [Alva's Nudisiri Virasat, 6–10 January 2027](/culture).
+Visiting Moodbidri in January? The campus hosts [Alva's Nudisiri–Virasat, 6–10 January 2027](/blog/alvas-nudisiri-virasat-2027-moodbidri-guide), with Vidyarthisiri, the students' festival, on 8 January.

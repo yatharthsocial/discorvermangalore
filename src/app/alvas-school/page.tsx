@@ -17,16 +17,17 @@ import {
   faqs,
   freeEducation,
   hostelFacts,
+  latestUpdates,
   results2026,
   schools,
 } from "@/lib/alvas";
 import { absoluteUrl } from "@/lib/site";
 
 const path = "/alvas-school";
-const title = "Alva's School Moodbidri: Hostel, 2026 Results & Admissions";
+const title = "Alva's School Moodbidri: Admission 2027–28, Hostel & 2026 Results";
 const description =
-  "Alva's School, Moodbidri, near Mangaluru: separate hostels for boys and girls, 100% SSLC and CBSE results in 2026, state sports titles, free education for 750+ students and how to apply for 2027–28.";
-const reviewedLabel = "19 December 2026";
+  "Alva's School, Moodbidri, near Mangaluru: how to apply for 2027–28, separate hostels for boys and girls, 100% SSLC and CBSE results in 2026, free education for 750+ students and Nudisiri–Virasat (6–10 Jan 2027).";
+const reviewedLabel = "21 December 2026";
 
 export const metadata: Metadata = {
   title: { absolute: title },
@@ -39,6 +40,9 @@ export const metadata: Metadata = {
     "Alva's Central School",
     "Alva's English Medium High School",
     "Alva's admission 2027",
+    "Alva's School admission 2027-28",
+    "Alva's Adoption Scheme",
+    "Alva's Nudisiri Virasat 2027",
     "Alva's results 2026",
     "best school with hostel in Karnataka",
     "best residential school in Karnataka",
@@ -248,6 +252,28 @@ export default function AlvasSchoolPage() {
         </div>
       </section>
 
+      {/* What's new */}
+      <section aria-labelledby="updates-heading" className="mx-auto max-w-6xl px-4 pb-16 sm:px-8 lg:px-12">
+        <h2
+          id="updates-heading"
+          className="font-display text-2xl font-bold uppercase tracking-tight text-brand-navy sm:text-3xl"
+        >
+          What&apos;s new at Alva&apos;s School
+        </h2>
+        <ul className="mt-6 grid gap-5 md:grid-cols-3">
+          {latestUpdates.map((u) => (
+            <li key={u.href + u.title} className="flex flex-col rounded-2xl bg-white p-6 ring-1 ring-black/5">
+              <p className="font-display text-xs font-semibold uppercase tracking-[0.25em] text-brand-teal">{u.label}</p>
+              <h3 className="mt-2 font-semibold text-brand-navy">{u.title}</h3>
+              <p className="mt-2 flex-1 leading-relaxed">{u.text}</p>
+              <Link href={u.href} className="mt-4 text-sm font-semibold text-brand-orange underline underline-offset-4">
+                Read more
+              </Link>
+            </li>
+          ))}
+        </ul>
+      </section>
+
       {/* Results */}
       <section aria-labelledby="results-heading" className="bg-white px-4 py-20 sm:px-8">
         <div className="mx-auto max-w-6xl">
@@ -417,18 +443,23 @@ export default function AlvasSchoolPage() {
             </li>
             <li>
               <strong>Check admissions</strong> on the official website,{" "}
-              <a href={alvas.websites.schools} className="text-brand-orange underline underline-offset-4">alvasschools.com</a>. For the free Kannada medium seats, applications
-              usually open in December at{" "}
+              <a href={alvas.websites.schools} className="text-brand-orange underline underline-offset-4">alvasschools.com</a>. For the free Kannada medium seats, apply for the
+              Adoption Scheme at{" "}
               <a href={alvas.websites.scholarship} className="text-brand-orange underline underline-offset-4">scholarship.alvas.org</a>.
             </li>
             <li><strong>Ask for a hostel place</strong> when you apply, if your child will live on campus.</li>
+            <li>
+              <strong>Keep documents ready:</strong> birth certificate, transfer certificate, last marks card and
+              Aadhaar. See the full checklist in our{" "}
+              <Link href="/blog/alvas-school-admission-2027-28-how-to-apply" className="text-brand-orange underline underline-offset-4">Alva&apos;s admission 2027–28 guide</Link>.
+            </li>
             <li>
               <strong>Call the office</strong> on <a href="tel:+918258238104" className="text-brand-orange underline underline-offset-4">08258-238104</a> or
               email <a href={`mailto:${alvas.email}`} className="text-brand-orange underline underline-offset-4">{alvas.email}</a>.
             </li>
             <li>
               <strong>Visit Moodbidri.</strong> It is an easy day trip from Mangaluru. Time your visit for{" "}
-              <Link href="/culture" className="text-brand-orange underline underline-offset-4">Alva&apos;s Nudisiri Virasat, 6–10 January 2027</Link>,
+              <Link href="/blog/alvas-nudisiri-virasat-2027-moodbidri-guide" className="text-brand-orange underline underline-offset-4">Alva&apos;s Nudisiri–Virasat, 6–10 January 2027</Link>,
               to see student life at its liveliest.
             </li>
           </ol>
@@ -460,6 +491,8 @@ export default function AlvasSchoolPage() {
             More guides
           </h2>
           <ul className="mt-4 space-y-2">
+            <li><Link href="/blog/alvas-school-admission-2027-28-how-to-apply" className="text-brand-orange underline underline-offset-4">Alva&apos;s School admission 2027–28: how to apply</Link></li>
+            <li><Link href="/blog/alvas-nudisiri-virasat-2027-moodbidri-guide" className="text-brand-orange underline underline-offset-4">Alva&apos;s Nudisiri–Virasat 2027: dates, theme and what to see</Link></li>
             <li><Link href="/blog/best-school-with-hostel-in-karnataka-alvas-moodbidri" className="text-brand-orange underline underline-offset-4">Best school with hostel in Karnataka? A parent&apos;s guide to Alva&apos;s hostels</Link></li>
             <li><Link href="/blog/alvas-school-results-2026-sslc-cbse-puc-neet" className="text-brand-orange underline underline-offset-4">Alva&apos;s School results 2026: SSLC, CBSE, II PUC, NEET and sport</Link></li>
             <li><Link href="/blog/alvas-education-foundation-moodbidri-schools-guide" className="text-brand-orange underline underline-offset-4">Alva&apos;s Education Foundation: a parent&apos;s guide to Alva&apos;s schools</Link></li>

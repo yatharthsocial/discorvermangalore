@@ -19,7 +19,7 @@ export const alvas = {
   telephone: "+91-8258-238104",
   email: "info@alvas.org",
   distanceFromMangaluru: "about 35 km",
-  reviewed: "2026-12-19",
+  reviewed: "2026-12-21",
   websites: {
     foundation: "https://alvas.org",
     schools: "https://alvasschools.com",
@@ -209,6 +209,31 @@ export const hostelFacts: { title: string; text: string; source: Source }[] = [
   },
 ];
 
+// Latest news and dates, newest first. Shown in the "What's new" block on /alvas-school.
+export const latestUpdates: { date: string; label: string; title: string; text: string; href: string }[] = [
+  {
+    date: "2026-12-21",
+    label: "21 Dec 2026",
+    title: "Admissions for 2027–28: how to apply",
+    text: "A step-by-step guide to applying to Alva's Central School (CBSE), Alva's English Medium High School (SSLC) and the free Adoption Scheme, with hostel tips and documents to keep ready.",
+    href: "/blog/alvas-school-admission-2027-28-how-to-apply",
+  },
+  {
+    date: "2026-12-21",
+    label: "6–10 Jan 2027",
+    title: "Alva's Nudisiri–Virasat 2027 in Moodbidri",
+    text: "The 31st Virasat and 17th Nudisiri, on the theme 'Kannada Manasu, Bhavishyada Kanasu'. Vidyarthisiri is on 8 January and Yuvasiri on 9 January. It is a good time for parents to visit the campus.",
+    href: "/blog/alvas-nudisiri-virasat-2027-moodbidri-guide",
+  },
+  {
+    date: "2026-11-06",
+    label: "Nov 2026",
+    title: "State U-17 athletics champions",
+    text: "Alva's School won the overall title in Bengaluru with 26 medals (11 gold, 8 silver, 7 bronze). 12 athletes qualified for nationals.",
+    href: "/blog/alvas-school-results-2026-sslc-cbse-puc-neet",
+  },
+];
+
 export const faqs: { question: string; answer: string }[] = [
   {
     question: "Which is the best school with hostel in Karnataka?",
@@ -243,7 +268,17 @@ export const faqs: { question: string; answer: string }[] = [
   {
     question: "How do I apply for admission to Alva's School for 2027–28?",
     answer:
-      "Apply through the official websites: alvascentralschool.com for CBSE, alvasschools.com for the English Medium High School and scholarship.alvas.org for the free Adoption Scheme. You can also call the Alva's Education Foundation office on 08258-238104. Adoption Scheme applications usually open in December.",
+      "Apply through the official websites: alvascentralschool.com for CBSE, alvasschools.com for the English Medium High School and scholarship.alvas.org for the free Adoption Scheme. Ask for a hostel place on the application. You can also call the Alva's Education Foundation office on 08258-238104. Our step-by-step admission guide for 2027–28 covers documents and selection.",
+  },
+  {
+    question: "Do I need a recommendation for Alva's free education?",
+    answer:
+      "No. Alva's Education Foundation says no influence or recommendation is needed. Students for the free Adoption Scheme are selected on merit, through an entrance test, a written round and an interview.",
+  },
+  {
+    question: "When is Alva's Nudisiri–Virasat 2027?",
+    answer:
+      "Alva's Nudisiri–Virasat 2027 runs from 6 to 10 January 2027 in Moodbidri. It is the 31st Virasat and 17th Nudisiri, on the theme 'Kannada Manasu, Bhavishyada Kanasu'. Alva's Vidyarthisiri, the students' festival, is on 8 January.",
   },
   {
     question: "Who founded Alva's Education Foundation?",
