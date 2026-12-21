@@ -11,9 +11,21 @@ export const site = {
   logo: "/vidyakashilogo.png",
   twitter: "", // e.g. "@vidyakashi"
   sameAs: [] as string[], // social profile URLs, used in Organization schema
+  // The person (or team) behind the articles. Shown on /about, in every article byline and in Article schema.
+  // A real, named author with a short bio and profile links is a strong trust signal for Google and AI answers.
   author: {
     name: "Vidyakashi Team",
+    // e.g. "Editor, Vidyakashi". Leave empty to hide.
+    jobTitle: "",
+    bio: "We are a small team writing practical, sourced guides to Mangaluru and to Alva's Education Foundation in Moodbidri for parents, students and visitors.",
+    // Public profiles of the author (LinkedIn, Instagram, X…). Used as sameAs in schema.
+    sameAs: [] as string[],
   },
+  // Public contact address for readers and corrections. Leave empty to hide.
+  contactEmail: "",
+  // State any relationship with institutions the site writes about (e.g. Alva's Education Foundation).
+  // Leave empty to hide. Google rewards clear disclosure.
+  disclosure: "",
 };
 
 export const absoluteUrl = (path = "/") => new URL(path, site.url).toString();

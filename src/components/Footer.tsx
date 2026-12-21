@@ -102,7 +102,10 @@ export function Footer() {
             © {new Date().getFullYear()} Discover Mangaluru. All rights
             reserved.
           </p>
-          <p>Made by Yatharth</p>
+          <p>
+            <Link href="/about" className="hover:text-brand-orange">About &amp; editorial standards</Link>
+            {" · "}Made by Yatharth
+          </p>
         </div>
       </div>
     </footer>

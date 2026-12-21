@@ -57,7 +57,14 @@ export default async function PostPage({ params }: PageProps<"/blog/[slug]">) {
     image: absoluteUrl(post.image ?? site.logo),
     datePublished: post.date,
     dateModified: post.updated ?? post.date,
-    author: { "@type": "Person", name: post.author ?? site.author.name },
+    author: {
+      "@type": "Person",
+      name: post.author ?? site.author.name,
+      // Articles by the site's own author point to the author profile on /about.
+      ...(!post.author || post.author === site.author.name
+        ? { "@id": absoluteUrl("/about#author"), url: absoluteUrl("/about") }
+        : {}),
+    },
     publisher: { "@id": absoluteUrl("/#organization") },
     mainEntityOfPage: url,
     keywords: post.tags.join(", "),
@@ -99,7 +106,11 @@ export default async function PostPage({ params }: PageProps<"/blog/[slug]">) {
       <header className="mt-4">
         <h1 className="text-4xl font-bold tracking-tight">{post.title}</h1>
         <p className="mt-3 text-sm opacity-60">
-          By {post.author ?? site.author.name} ·{" "}
+          By{" "}
+          <Link href="/about#author" rel="author" className="underline underline-offset-2 hover:opacity-80">
+            {post.author ?? site.author.name}
+          </Link>{" "}
+          ·{" "}
           <time dateTime={post.date}>{dateFmt.format(new Date(post.date))}</time>
           {post.updated && (
             <> · Updated <time dateTime={post.updated}>{dateFmt.format(new Date(post.updated))}</time></>

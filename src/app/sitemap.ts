@@ -15,6 +15,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: absoluteUrl("/beaches"), lastModified: latest, changeFrequency: "monthly", priority: 0.9 },
     { url: absoluteUrl("/alvas-school"), lastModified: latest, changeFrequency: "weekly", priority: 1 },
     { url: absoluteUrl("/education"), lastModified: latest, changeFrequency: "weekly", priority: 1 },
+    { url: absoluteUrl("/about"), lastModified: reviewed, changeFrequency: "yearly", priority: 0.5 },
     { url: absoluteUrl("/blog"), lastModified: latest, changeFrequency: "daily", priority: 0.9 },
     ...posts.map((p) => ({
       url: absoluteUrl(`/blog/${p.slug}`),
