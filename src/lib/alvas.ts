@@ -19,7 +19,7 @@ export const alvas = {
   telephone: "+91-8258-238104",
   email: "info@alvas.org",
   distanceFromMangaluru: "about 35 km",
-  reviewed: "2026-12-21",
+  reviewed: "2026-12-23",
   websites: {
     foundation: "https://alvas.org",
     schools: "https://alvasschools.com",
@@ -28,6 +28,7 @@ export const alvas = {
     englishHighSchool: "https://alvasschools.com/alvas-english-medium-high-school/",
     scholarship: "https://scholarship.alvas.org",
     medicalCollege: "https://www.aimsarc.org/",
+    nudisiriRegistration: "https://nudisiri.alvas.org/#portal",
   },
 } as const;
 
@@ -212,6 +213,13 @@ export const hostelFacts: { title: string; text: string; source: Source }[] = [
 // Latest news and dates, newest first. Shown in the "What's new" block on /alvas-school.
 export const latestUpdates: { date: string; label: string; title: string; text: string; href: string }[] = [
   {
+    date: "2026-12-23",
+    label: "8 Jan 2027",
+    title: "Alva's Central School student to preside over Vidyarthisiri 2027",
+    text: "Vishnupriya of Alva's Central School chairs the students' conference on 8 January; T S Nagabharana inaugurates. Nudisiri–Virasat delegate registration is open at nudisiri.alvas.org (Rs 500 for five days, food and stay included).",
+    href: "/blog/alvas-vidyarthisiri-2027-nudisiri-registration-awards",
+  },
+  {
     date: "2026-12-21",
     label: "21 Dec 2026",
     title: "Admissions for 2027–28: how to apply",
@@ -279,6 +287,11 @@ export const faqs: { question: string; answer: string }[] = [
     question: "When is Alva's Nudisiri–Virasat 2027?",
     answer:
       "Alva's Nudisiri–Virasat 2027 runs from 6 to 10 January 2027 in Moodbidri. It is the 31st Virasat and 17th Nudisiri, on the theme 'Kannada Manasu, Bhavishyada Kanasu'. Alva's Vidyarthisiri, the students' festival, is on 8 January.",
+  },
+  {
+    question: "How do I register for Alva's Nudisiri–Virasat 2027?",
+    answer:
+      "Register as a delegate at nudisiri.alvas.org. The fee is Rs 500 and covers food and accommodation for all five days, 6 to 10 January 2027. The festival is also open to the public. Vishnupriya, a student of Alva's Central School, presides over Alva's Vidyarthisiri on 8 January.",
   },
   {
     question: "Who founded Alva's Education Foundation?",

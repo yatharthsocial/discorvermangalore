@@ -2,7 +2,7 @@
 title: "Best School with Hostel in Karnataka? A Parent's Guide to Alva's Hostels in Moodbidri"
 description: "Looking for the best school with hostel in Karnataka? This guide covers Alva's School hostels in Moodbidri, near Mangaluru: separate boys' and girls' hostels, wardens, food, study support, sport, safety, 2026 results and how to apply."
 date: 2026-12-19
-updated: 2026-12-21
+updated: 2026-12-23
 author: "Vidyakashi Team"
 image: "/alvas-schools-moodbidri.jpg"
 tags:
@@ -33,7 +33,7 @@ Searching for the **best school with hostel in Karnataka**? Karnataka has **no o
 
 This guide explains what Alva's hostels offer and how they compare across boards. See all the facts in one place on our [Alva's School hub page](/alvas-school).
 
-*Last reviewed 21 December 2026. Confirm fees, seats and dates with the school before applying. Ready to apply? Follow our [Alva's School admission 2027–28 guide](/blog/alvas-school-admission-2027-28-how-to-apply).*
+*Last reviewed 23 December 2026. Confirm fees, seats and dates with the school before applying. Ready to apply? Follow our [Alva's School admission 2027–28 guide](/blog/alvas-school-admission-2027-28-how-to-apply).*
 
 ## What do Alva's hostels offer?
 

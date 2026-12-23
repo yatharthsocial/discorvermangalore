@@ -2,7 +2,7 @@
 title: "Alva's School Results 2026: 100% SSLC, 100% CBSE, State Topper in II PUC and NEET 653"
 description: "All of Alva's 2026 results in one place: 100% SSLC with 75 students above 600, 100% CBSE Class 10 for the sixth year, a 600/600 II PUC state topper, a NEET score of 653, State U-17 athletics champions and 150 new MBBS seats."
 date: 2026-12-19
-updated: 2026-12-21
+updated: 2026-12-23
 author: "Vidyakashi Team"
 image: "/alvas-schools-moodbidri.jpg"
 tags:
@@ -31,7 +31,7 @@ faqs:
 
 **Alva's School** and the colleges of **Alva's Education Foundation** in **Moodbidri**, near Mangaluru, had a strong 2026. Here are the year's results and achievements in one place, each linked to the news report it comes from.
 
-*Last reviewed 21 December 2026. For schools, hostels and admissions, see our [Alva's School hub](/alvas-school).*
+*Last reviewed 23 December 2026. For schools, hostels and admissions, see our [Alva's School hub](/alvas-school).*
 
 ## 2026 at a glance
 

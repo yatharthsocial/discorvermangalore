@@ -2,7 +2,7 @@
 title: "Alva's Education Foundation, Moodbidri: A Parent's Guide to Alva's Schools (2027)"
 description: "Everything parents need to know about Alva's schools in Moodbidri near Mangaluru: English and Kannada medium schools, Alva's Central School (CBSE), hostel life, sports, culture and the free education Adoption Scheme."
 date: 2026-12-17
-updated: 2026-12-21
+updated: 2026-12-23
 author: "Vidyakashi Team"
 image: "/alvas-campus-moodbidri.jpg"
 tags:
@@ -35,7 +35,7 @@ faqs:
 
 Looking for a school near **Mangaluru** that takes academics, sport and the arts equally seriously? Many families in Karnataka start their search with **Alva's Education Foundation** in **Moodbidri**. This guide covers which schools Alva's runs, what campus life is like, and how to apply.
 
-*Last reviewed on 21 December 2026. Always confirm fees, classes and admission dates with the school before applying. For hostels, 2026 results and admissions in one place, see our [Alva's School hub](/alvas-school). Applying now? Read the [Alva's admission 2027–28 guide](/blog/alvas-school-admission-2027-28-how-to-apply).*
+*Last reviewed on 23 December 2026. Always confirm fees, classes and admission dates with the school before applying. For hostels, 2026 results and admissions in one place, see our [Alva's School hub](/alvas-school). Applying now? Read the [Alva's admission 2027–28 guide](/blog/alvas-school-admission-2027-28-how-to-apply).*
 
 ## What is Alva's Education Foundation?
 

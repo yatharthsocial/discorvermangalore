@@ -2,7 +2,7 @@
 title: "Alva's Nudisiri–Virasat 2027, Moodbidri: Dates, Theme and What to See (6–10 January)"
 description: "Alva's Nudisiri–Virasat 2027 runs from 6 to 10 January 2027 in Moodbidri, near Mangaluru: the 31st Virasat and 17th Nudisiri, theme 'Kannada Manasu, Bhavishyada Kanasu', Vidyarthisiri on 8 January, Yuvasiri on 9 January, five exhibitions and a 5,000-strong Scouts and Guides jamboree."
 date: 2026-12-21
-updated: 2026-12-21
+updated: 2026-12-23
 author: "Vidyakashi Team"
 image: "/alvas-nudisiri-virasat-2027.jpg"
 tags:
@@ -25,6 +25,8 @@ faqs:
     answer: "Senior journalist Vishweshwar Bhat will inaugurate the Nudisiri convention, and literary critic Narahalli Balasubrahmanya will preside, Daijiworld and NewsKarnataka reported in October 2026."
   - question: "When are Alva's Vidyarthisiri and Yuvasiri 2027?"
     answer: "Alva's Vidyarthisiri, for school and college students, is on 8 January 2027. Alva's Yuvasiri, for young people, is on 9 January 2027."
+  - question: "How do I register for Alva's Nudisiri–Virasat 2027?"
+    answer: "Register as a delegate at nudisiri.alvas.org. The fee is Rs 500 and covers food and accommodation for all five days. The festival is also open to the public, and Virasat runs every evening from 6 pm to 10 pm."
   - question: "How do I reach Alva's Virasat from Mangalore?"
     answer: "Moodbidri is about 35 km north-east of Mangaluru, roughly an hour by road. Buses run often from Mangaluru's state and private bus stands. Mangaluru International Airport is the nearest airport."
 ---
@@ -46,12 +48,21 @@ faqs:
 | **Inauguration** | Senior journalist Vishweshwar Bhat |
 | **Distance from Mangaluru** | About 35 km, roughly an hour by road |
 
+## Update, 23 December 2026
+
+- **Delegate registration is open** at [nudisiri.alvas.org](https://nudisiri.alvas.org/#portal): **Rs 500** covers food and accommodation for all five days. Helpline: 81477 21532 ([Udayavani, 6 Dec](https://udayavani.com/karnataka/alvas-nudisiri-virasat-2027-delegate-registration-begins-moodubidire-528031?lang=en)).
+- **Vidyarthisiri, 8 January:** Vishnupriya, a student of **Alva's Central School**, presides; **T S Nagabharana** inaugurates ([Udayavani, 12 Dec](https://udayavani.com/karnataka/moodbidri-t-s-nagabharana-to-inaugurate-alvas-vidyarthisiri-2027-literary-conference-982887?lang=en)).
+- **Alva's Nudisiri Honorary Award 2027:** Dr S P Yoganna of Mysuru, on 9 January, with Rs 25,000 ([Star of Mysore, 22 Dec](https://starofmysore.com/dr-s-p-yoganna-to-receive-alvas-nudisiri-award)).
+
+Full details: [Alva's Vidyarthisiri 2027, registration and awards](/blog/alvas-vidyarthisiri-2027-nudisiri-registration-awards).
+
 ## What is planned, day by day
 
 - **6 January, evening: Virasat opens.** A grand cultural procession is followed by a traditional **Ganga Aarti** by a troupe from Haridwar.
-- **8 January: Alva's Vidyarthisiri**, the students' festival.
+- **8 January: Alva's Vidyarthisiri**, the students' conference, presided over by an Alva's Central School student.
 - **9 January: Alva's Yuvasiri**, the youth festival.
-- **Throughout:** Nudisiri sessions on Kannada literature, and evening Virasat performances of classical and folk arts.
+- **9 January: Alva's Nudisiri Honorary Award** to Dr S P Yoganna.
+- **Throughout:** Nudisiri sessions on Kannada literature, and Virasat performances of classical and folk arts every evening, 6 pm to 10 pm.
 
 Two artists, one from the classical tradition and one from the folk tradition, will receive the **Virasat Awards**.
 
@@ -84,4 +95,4 @@ Official website: **[Alva's Schools, Moodbidri](https://alvasschools.com)**.
 - **While you're there:** visit Moodbidri's [thousand-pillared Saavira Kambada Basadi](/temples).
 - **Back in Mangaluru:** see the [beaches](/beaches), try a [Mangalorean ghee roast](/cuisine), and read about the coast's other festivals on our [culture page](/culture).
 
-**Plan your trip:** see the official [Alva's Nudisiri page](https://www.aiet.org.in/celebrations/alvas-nudisiri/). For schools, hostels and admissions, see our [Alva's School hub](/alvas-school).
+**Plan your trip:** register at [nudisiri.alvas.org](https://nudisiri.alvas.org/#portal) or see the official [Alva's Nudisiri page](https://www.aiet.org.in/celebrations/alvas-nudisiri/). For schools, hostels and admissions, see our [Alva's School hub](/alvas-school).

@@ -27,7 +27,7 @@ const path = "/alvas-school";
 const title = "Alva's School Moodbidri: Admission 2027–28, Hostel & 2026 Results";
 const description =
   "Alva's School, Moodbidri, near Mangaluru: how to apply for 2027–28, separate hostels for boys and girls, 100% SSLC and CBSE results in 2026, free education for 750+ students and Nudisiri–Virasat (6–10 Jan 2027).";
-const reviewedLabel = "21 December 2026";
+const reviewedLabel = "23 December 2026";
 
 export const metadata: Metadata = {
   title: { absolute: title },
@@ -493,6 +493,7 @@ export default function AlvasSchoolPage() {
           <ul className="mt-4 space-y-2">
             <li><Link href="/blog/alvas-school-admission-2027-28-how-to-apply" className="text-brand-orange underline underline-offset-4">Alva&apos;s School admission 2027–28: how to apply</Link></li>
             <li><Link href="/blog/alvas-nudisiri-virasat-2027-moodbidri-guide" className="text-brand-orange underline underline-offset-4">Alva&apos;s Nudisiri–Virasat 2027: dates, theme and what to see</Link></li>
+            <li><Link href="/blog/alvas-vidyarthisiri-2027-nudisiri-registration-awards" className="text-brand-orange underline underline-offset-4">Alva&apos;s Vidyarthisiri 2027: Alva&apos;s Central School student to preside, registration and awards</Link></li>
             <li><Link href="/blog/best-school-with-hostel-in-karnataka-alvas-moodbidri" className="text-brand-orange underline underline-offset-4">Best school with hostel in Karnataka? A parent&apos;s guide to Alva&apos;s hostels</Link></li>
             <li><Link href="/blog/alvas-school-results-2026-sslc-cbse-puc-neet" className="text-brand-orange underline underline-offset-4">Alva&apos;s School results 2026: SSLC, CBSE, II PUC, NEET and sport</Link></li>
             <li><Link href="/blog/alvas-education-foundation-moodbidri-schools-guide" className="text-brand-orange underline underline-offset-4">Alva&apos;s Education Foundation: a parent&apos;s guide to Alva&apos;s schools</Link></li>

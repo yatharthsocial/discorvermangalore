@@ -2,7 +2,7 @@
 title: "Alva's School Admission 2027–28: How to Apply for CBSE, SSLC, Hostel and Free Seats"
 description: "A step-by-step guide to Alva's School admission for 2027–28 in Moodbidri, near Mangaluru: which school to choose (CBSE or state board), how to ask for a hostel place, the free Adoption Scheme, documents to keep ready and who to call."
 date: 2026-12-21
-updated: 2026-12-21
+updated: 2026-12-23
 author: "Vidyakashi Team"
 image: "/alvas-schools-moodbidri.jpg"
 tags:
@@ -31,7 +31,7 @@ faqs:
 
 Planning to move your child to **Alva's School, Moodbidri** for the **2027–28** school year? This guide walks you through admission step by step: which school to pick, how to ask for a hostel place, how the free **Adoption Scheme** works and who to call.
 
-*Published 21 December 2026. Admission dates and fees change every year, so confirm them on the official website, [alvasschools.com](https://alvasschools.com), before you apply. For results, hostels and schools in one place, see our [Alva's School hub](/alvas-school).*
+*Published 21 December 2026. Admission dates and fees change every year, so confirm them on the official website, [alvasschools.com](https://alvasschools.com), before you apply. For results, hostels and schools in one place, see our [Alva's School hub](/alvas-school). Updated 23 December 2026: visiting during Nudisiri–Virasat (6–10 January)? See [Vidyarthisiri 2027, registration and awards](/blog/alvas-vidyarthisiri-2027-nudisiri-registration-awards).*
 
 ## Step 1: Choose the right Alva's school
 
