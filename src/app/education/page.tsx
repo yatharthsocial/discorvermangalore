@@ -12,11 +12,30 @@ import type {
 import logo from "@/assets/dm-logo.png";
 import { EducationDirectory } from "@/components/EducationDirectory";
 import { JsonLd } from "@/components/JsonLd";
+import { alvas as alvasInfo, latestUpdates, results2026 } from "@/lib/alvas";
 import { faqs, forFilter, institutions } from "@/lib/education";
 import { absoluteUrl, site } from "@/lib/site";
 
 const description =
-  "Schools and colleges in and around Mangaluru, led by Alva's Education Foundation, Moodbidri: Alva's English and Kannada medium schools, Alva's Central School (CBSE), hostels, sports and medical, engineering and MBA colleges.";
+  "Schools and colleges in and around Mangaluru, led by Alva's School, Moodbidri, one of Karnataka's best-known schools with hostel: separate boys' and girls' hostels, 100% SSLC and CBSE results in 2026, admissions 2027–28, plus medical, engineering and MBA colleges.";
+
+const hostelGuideHref = "/blog/best-school-with-hostel-in-karnataka-alvas-moodbidri";
+
+const reviewedLabel = new Date(site.updated).toLocaleDateString("en-IN", {
+  day: "numeric",
+  month: "long",
+  year: "numeric",
+  timeZone: "Asia/Kolkata",
+});
+
+const hostelPoints = [
+  "Separate hostels for boys and girls, with full-time wardens",
+  "Food, school buses and CCTV across campus",
+  "Supervised evening study: coaching, IIT and remedial classes",
+  "Sport coaching on campus with 45+ Ekalavya coaches",
+  "CBSE (Alva's Central School) or state syllabus (SSLC)",
+  "Free hostel and education for 750+ students (Adoption Scheme)",
+];
 
 const guideHref = "/blog/alvas-education-foundation-moodbidri-schools-guide";
 
@@ -25,7 +44,7 @@ const alvas = institutions.find((i) => i.id === "alvas-education-foundation");
 export const metadata: Metadata = {
   // Kept to ~60 characters (without the site-name suffix) so Google shows it in full.
   title: {
-    absolute: "Education in Mangaluru | Alva's Education Foundation",
+    absolute: "Education in Mangaluru | Alva's School & Hostels, Moodbidri",
   },
   description,
   keywords: [
@@ -45,6 +64,10 @@ export const metadata: Metadata = {
     "Alva's hostel",
     "Alva's admission 2027",
     "best schools in Karnataka",
+    "best school with hostel in Karnataka",
+    "best hostel facility school in Karnataka",
+    "best boarding school in Karnataka",
+    "residential school near Mangalore",
     "best residential schools in Karnataka",
     "best schools near Mangalore",
     "schools in Moodbidri",
@@ -211,14 +234,119 @@ export default function EducationPage() {
         </p>
         <p className="mt-3 text-sm text-brand-navy/60">
           Last reviewed{" "}
-          <time dateTime={site.updated}>19 December 2026</time>
+          <time dateTime={site.updated}>{reviewedLabel}</time>
         </p>
+      </section>
+
+      {/* Featured: Alva's School, best-known school with hostel in Karnataka */}
+      <section
+        aria-labelledby="alvas-heading"
+        className="bg-brand-navy px-4 py-16 text-white sm:px-8 lg:px-12"
+      >
+        <div className="mx-auto max-w-6xl">
+          <p className="text-xs font-semibold uppercase tracking-[0.3em] text-brand-orange">
+            Featured · Admissions 2027–28 open
+          </p>
+          <h2
+            id="alvas-heading"
+            className="mt-3 max-w-3xl text-balance font-display text-3xl font-bold uppercase tracking-tight sm:text-4xl"
+          >
+            Looking for the best school with hostel in Karnataka?
+          </h2>
+          <p className="mt-4 max-w-3xl leading-relaxed text-white/85">
+            Karnataka has no official ranking, but one campus comes up again and
+            again with parents:{" "}
+            <strong className="text-white">Alva&apos;s School</strong> on the
+            Vidyagiri campus of Alva&apos;s Education Foundation in Moodbidri,
+            about 35 km from Mangaluru.
+          </p>
+
+          <div className="mt-10 grid gap-10 lg:grid-cols-2">
+            <div>
+              <h3 className="font-display text-lg font-semibold uppercase tracking-wide text-brand-orange">
+                Hostel facilities
+              </h3>
+              <ul className="mt-4 space-y-2">
+                {hostelPoints.map((p) => (
+                  <li key={p} className="flex gap-2 leading-relaxed">
+                    <span aria-hidden className="text-brand-orange">✓</span>
+                    {p}
+                  </li>
+                ))}
+              </ul>
+              <div className="mt-6 flex flex-wrap gap-3 text-sm">
+                <Link
+                  href={hostelGuideHref}
+                  className="rounded-full bg-brand-orange px-5 py-2.5 font-semibold text-white hover:bg-brand-teal"
+                >
+                  Hostel guide &amp; 10-point checklist
+                </Link>
+                <Link
+                  href="/blog/alvas-school-admission-2027-28-how-to-apply"
+                  className="rounded-full px-5 py-2.5 font-semibold ring-1 ring-white/40 hover:ring-brand-orange"
+                >
+                  How to apply for 2027–28
+                </Link>
+              </div>
+            </div>
+
+            <div>
+              <h3 className="font-display text-lg font-semibold uppercase tracking-wide text-brand-orange">
+                2026 results
+              </h3>
+              <dl className="mt-4 grid grid-cols-2 gap-4">
+                {results2026.slice(0, 4).map((r) => (
+                  <div key={r.label} className="rounded-2xl bg-white/5 p-4 ring-1 ring-white/10">
+                    <dt className="text-sm text-white/70">{r.label}</dt>
+                    <dd className="mt-1 font-display text-2xl font-bold text-white">{r.value}</dd>
+                  </div>
+                ))}
+              </dl>
+              <p className="mt-3 text-xs text-white/60">
+                Sources and details on the{" "}
+                <Link href="/alvas-school" className="underline underline-offset-4">
+                  Alva&apos;s School hub
+                </Link>
+                .
+              </p>
+            </div>
+          </div>
+
+          <h3 className="mt-12 font-display text-lg font-semibold uppercase tracking-wide text-brand-orange">
+            Latest from Alva&apos;s
+          </h3>
+          <ul className="mt-4 grid gap-4 md:grid-cols-3">
+            {latestUpdates.slice(0, 3).map((u) => (
+              <li key={u.title} className="rounded-2xl bg-white/5 p-5 ring-1 ring-white/10">
+                <p className="text-xs font-semibold uppercase tracking-[0.2em] text-white/60">{u.label}</p>
+                <Link href={u.href} className="mt-2 block font-semibold leading-snug hover:text-brand-orange">
+                  {u.title}
+                </Link>
+              </li>
+            ))}
+          </ul>
+
+          <p className="mt-10 text-sm text-white/80">
+            Official websites:{" "}
+            <a href={alvasInfo.websites.schools} className="font-semibold text-brand-orange underline underline-offset-4">
+              Alva&apos;s Schools, Moodbidri
+            </a>{" "}
+            ·{" "}
+            <a href={alvasInfo.websites.centralSchool} className="underline underline-offset-4">
+              Alva&apos;s Central School (CBSE)
+            </a>{" "}
+            ·{" "}
+            <a href={alvasInfo.websites.scholarship} className="underline underline-offset-4">
+              Free Adoption Scheme
+            </a>
+          </p>
+        </div>
       </section>
 
       {/* Directory */}
       <section
         aria-labelledby="directory-heading"
-        className="mx-auto max-w-6xl px-4 pb-24 sm:px-8 lg:px-12"
+        className="mx-auto max-w-6xl px-4 pb-24 pt-16 sm:px-8 lg:px-12"
       >
         <h2
           id="directory-heading"

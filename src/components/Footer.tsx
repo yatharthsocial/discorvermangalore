@@ -17,6 +17,7 @@ const topics = [
 const alvasLinks = [
   { label: "Alva's Schools, Moodbidri (official site)", href: alvas.websites.schools },
   { label: "Alva's School: hostel & admissions", href: "/alvas-school" },
+  { label: "Best school with hostel in Karnataka", href: "/blog/best-school-with-hostel-in-karnataka-alvas-moodbidri" },
   { label: "Alva's admission 2027–28", href: "/blog/alvas-school-admission-2027-28-how-to-apply" },
   { label: "Alva's results 2026", href: "/blog/alvas-school-results-2026-sslc-cbse-puc-neet" },
   { label: "Alva's Education Foundation", href: alvas.websites.foundation },

@@ -19,7 +19,7 @@ export const alvas = {
   telephone: "+91-8258-238104",
   email: "info@alvas.org",
   distanceFromMangaluru: "about 35 km",
-  reviewed: "2026-12-23",
+  reviewed: "2026-12-24",
   websites: {
     foundation: "https://alvas.org",
     schools: "https://alvasschools.com",
@@ -91,6 +91,16 @@ export const results2026: Stat[] = [
     source: {
       label: "Pingara, 6 Nov 2026",
       url: "https://pingara.com/kannada-news/26-medals-for-alvas-school-12-athletes-qualify-for-national-level/",
+    },
+  },
+  {
+    value: "11 medals",
+    label: "State PU girls' athletics",
+    detail:
+      "Alva's PU College girls won 5 gold, 2 silver and 4 bronze at the state-level PU girls' athletics meet in Vijayapura on 14–15 December 2026. Eight athletes qualified for nationals.",
+    source: {
+      label: "Udayavani, 17 Dec 2026",
+      url: "https://udayavani.com/karnataka/alvas-college-wins-11-medals-at-state-level-girls-athletics-meet-222450?lang=en",
     },
   },
   {
@@ -212,6 +222,13 @@ export const hostelFacts: { title: string; text: string; source: Source }[] = [
 
 // Latest news and dates, newest first. Shown in the "What's new" block on /alvas-school.
 export const latestUpdates: { date: string; label: string; title: string; text: string; href: string }[] = [
+  {
+    date: "2026-12-24",
+    label: "Dec 2026",
+    title: "11 medals at the state PU athletics meet, 8 to nationals",
+    text: "Alva's PU College girls won 5 gold, 2 silver and 4 bronze in Vijayapura on 14–15 December. Hostel athletes train on campus with Alva's coaches; see our guide to the best school with hostel in Karnataka.",
+    href: "/blog/best-school-with-hostel-in-karnataka-alvas-moodbidri",
+  },
   {
     date: "2026-12-23",
     label: "8 Jan 2027",

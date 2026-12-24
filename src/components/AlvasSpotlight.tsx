@@ -86,6 +86,9 @@ export function AlvasCallout() {
         <Link href="/blog/alvas-school-admission-2027-28-how-to-apply" className="underline underline-offset-4">
           How to apply for 2027–28
         </Link>
+        <Link href="/blog/best-school-with-hostel-in-karnataka-alvas-moodbidri" className="underline underline-offset-4">
+          Hostel guide &amp; checklist
+        </Link>
         <a href={alvas.websites.centralSchool} className="underline underline-offset-4">
           Alva&apos;s Central School (CBSE)
         </a>

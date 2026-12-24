@@ -322,6 +322,11 @@ export const faqs: { question: string; answer: string }[] = [
       "Alva's Education Foundation runs a kindergarten, an English medium higher primary school, Alva's English Medium High School, Alva's Kannada Medium School, Alva's Central School (CBSE) and Alva's Special School, all on its Vidyagiri campus in Moodbidri near Mangaluru.",
   },
   {
+    question: "Which is the best school with hostel in Karnataka?",
+    answer:
+      "Karnataka has no official ranking of residential schools. Alva's School on the Vidyagiri campus in Moodbidri, about 35 km from Mangaluru, is one of the best-known. It has separate hostels for boys and girls with full-time wardens, food, transport and supervised evening study; 100% SSLC and CBSE Class 10 results in 2026; the State U-17 athletics title; and free hostel and education for 750+ students under the Adoption Scheme.",
+  },
+  {
     question: "Is Alva's a residential school?",
     answer:
       "Yes. Alva's has separate hostels for boys and girls, with full-time wardens, food and transport, on its Vidyagiri campus in Moodbidri. Students follow a structured routine of study, sports and cultural training. Confirm hostel availability for your child's class with the school.",
@@ -344,6 +349,6 @@ export const faqs: { question: string; answer: string }[] = [
   {
     question: "How do I get admission to Alva's school?",
     answer:
-      "Contact the schools directly through alvasschools.com, alvascentralschool.com or alvas.org, or call the Alva's Education Foundation office in Moodbidri on 08258-238104.",
+      "Apply through alvasschools.com (state syllabus), alvascentralschool.com (CBSE) or scholarship.alvas.org (free Adoption Scheme), and ask for a hostel place on the form. You can also call the Alva's Education Foundation office in Moodbidri on 08258-238104. Our Alva's admission 2027–28 guide walks through each step.",
   },
 ];

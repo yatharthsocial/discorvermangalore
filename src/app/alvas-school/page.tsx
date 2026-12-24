@@ -27,7 +27,7 @@ const path = "/alvas-school";
 const title = "Alva's School Moodbidri: Admission 2027–28, Hostel & 2026 Results";
 const description =
   "Alva's School, Moodbidri, near Mangaluru: how to apply for 2027–28, separate hostels for boys and girls, 100% SSLC and CBSE results in 2026, free education for 750+ students and Nudisiri–Virasat (6–10 Jan 2027).";
-const reviewedLabel = "23 December 2026";
+const reviewedLabel = "24 December 2026";
 
 export const metadata: Metadata = {
   title: { absolute: title },
