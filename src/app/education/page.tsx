@@ -245,7 +245,7 @@ export default function EducationPage() {
       >
         <div className="mx-auto max-w-6xl">
           <p className="text-xs font-semibold uppercase tracking-[0.3em] text-brand-orange">
-            Featured · Admissions 2027–28 open
+            Featured · Admissions 2027–28
           </p>
           <h2
             id="alvas-heading"
